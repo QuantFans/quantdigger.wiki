@@ -8,7 +8,7 @@ QuantDigger是一个基于python的量化回测框架。它借鉴了主流商业
 
 ## 目录
 
-* [安装](安装)
+* [[安装]]
 * [策略接口实例](策略接口实例)
 * [数据源配置](datasource.md)
 * [更多策略](more_strategy.md)
