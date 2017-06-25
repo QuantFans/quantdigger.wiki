@@ -1,4 +1,4 @@
-## 目录
+## [目录](https://github.com/QuantFans/quantdigger/wiki)
 
 [[安装]]
 
