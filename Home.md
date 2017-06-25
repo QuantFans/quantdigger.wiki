@@ -21,7 +21,7 @@ QuantDigger是一个基于python的量化回测框架。它借鉴了主流商业
 * [[界面]]
 * [[数据结构]]
 
-## [开发计划]
+## 开发计划
 * [[0.6版]]
 
 [zipline]: https://github.com/quantopian/zipline "zipline"
